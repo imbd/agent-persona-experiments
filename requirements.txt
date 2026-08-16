@@ -1,0 +1,4 @@
+openai>=1.99.6,<3
+e2b-code-interpreter>=2.5.0,<3
+python-dotenv>=1.0.0,<2
+
